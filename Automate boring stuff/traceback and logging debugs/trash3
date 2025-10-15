@@ -1,0 +1,26 @@
+import psycopg2
+
+def delete_all_data():
+    conn = psycopg2.connect(
+        host="localhost",
+        database="postgredb", 
+        user="postgres"
+    )
+    cur = conn.cursor()
+    
+    # Delete ALL records
+    cur.execute("DELETE FROM accounts")
+    conn.commit()
+    
+    print(f"✅ Deleted all records from accounts table")
+    
+    # Verify table is empty
+    cur.execute("SELECT COUNT(*) FROM accounts")
+    count = cur.fetchone()[0]
+    print(f"📊 Records remaining: {count}")
+    
+    cur.close()
+    conn.close()
+
+if __name__ == "__main__":
+    delete_all_data()

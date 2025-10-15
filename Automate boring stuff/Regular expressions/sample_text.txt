@@ -1,0 +1,9 @@
+Hello, this is Panos.
+
+Contact me at panos@example.com or support@company.org.
+
+My phone number is 694-555-1234 or (231)-678-9999. You can also try 210-444-8888 ext. 42.
+
+Some invalid emails: notanemail@, @nope.com, test@site
+
+Thanks!

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/panos/Documents/python/Automate boring stuff/traceback and logging debugs/test.py", line 15, in <module>
+    raise Exception("THIS IS THE ERROR MESSAGE.")
+Exception: THIS IS THE ERROR MESSAGE.
+
+----------------------------------------
